@@ -20,4 +20,4 @@ This is a simple text-based Hangman Game developed using Python as part of the C
    python main.py
 
 ## Author
-Sarjerao Patil
+Payal Sarjerao Patil
